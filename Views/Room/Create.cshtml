@@ -1,0 +1,48 @@
+@model DoAnChuyenNganh.Models.Room
+
+@{
+    ViewData["Title"] = "Thêm phòng mới";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0">
+                <div class="card-header text-white" style="background-color: #2c2c2c;">
+                    <h4 class="mb-0 text-uppercase" style="color: #c5a059;">Thêm Phòng Mới</h4>
+                </div>
+                <div class="card-body p-4">
+                    <!-- ĐÃ THÊM: method="post" và asp-antiforgery="true" -->
+                    <form asp-action="Create" method="post" asp-antiforgery="true">
+                        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label fw-bold">Tên Phòng</label>
+                            <input asp-for="Name" class="form-control" placeholder="Nhập tên phòng..." />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Price" class="form-label fw-bold">Giá (VNĐ)</label>
+                            <input asp-for="Price" class="form-control" placeholder="Nhập giá..." />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Room_tipe" class="form-label fw-bold">Loại phòng</label>
+                            <input asp-for="Room_tipe" class="form-control" placeholder="Ví dụ: Deluxe, Standard..." />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="ImageUrl" class="form-label fw-bold">Link Hình Ảnh</label>
+                            <input asp-for="ImageUrl" class="form-control" placeholder="Dán link ảnh tại đây..." />
+                        </div>
+
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn text-white" style="background-color: #c5a059; padding: 12px;">Tạo Phòng</button>
+                            <a asp-action="Index" class="btn btn-outline-secondary mt-2">Quay lại danh sách</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,41 @@
+@model DoAnChuyenNganh.Models.Room
+
+@{
+    ViewData["Title"] = "Xóa phòng";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0">
+                <div class="card-header text-white bg-danger">
+                    <h4 class="mb-0 text-uppercase">Cảnh báo: Bạn muốn xóa phòng này?</h4>
+                </div>
+                <div class="card-body p-4">
+                    <p class="lead">Bạn có chắc chắn muốn xóa phòng <strong>@Model.Name</strong> không? Dữ liệu này sẽ không thể khôi phục sau khi xóa.</p>
+
+                    <hr />
+
+                    <dl class="row">
+                        <dt class="col-sm-4">Tên Phòng</dt>
+                        <dd class="col-sm-8">@Model.Name</dd>
+
+                        <dt class="col-sm-4">Giá</dt>
+                        <dd class="col-sm-8 text-success fw-bold">@Model.Price.ToString("N0") VNĐ</dd>
+
+                        <dt class="col-sm-4">Loại phòng</dt>
+                        <dd class="col-sm-8">@Model.Room_tipe</dd>
+                    </dl>
+
+                    <form asp-action="Delete">
+                        <input type="hidden" asp-for="Id" />
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn btn-danger">Xác nhận xóa</button>
+                            <a asp-action="Index" class="btn btn-outline-secondary">Hủy bỏ</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,38 @@
+@model DoAnChuyenNganh.Models.Room
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0">
+                <div class="card-header text-white" style="background-color: #2c2c2c;">
+                    <h4 class="mb-0 text-uppercase" style="color: #c5a059;">Chỉnh Sửa Thông Tin</h4>
+                </div>
+                <div class="card-body p-4">
+                    <form asp-action="Edit">
+                        <!-- Quan trọng: ID ẩn để controller nhận diện bản ghi -->
+                        <input type="hidden" asp-for="Id" />
+
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label">Tên Phòng</label>
+                            <input asp-for="Name" class="form-control" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Price" class="form-label">Giá (VNĐ)</label>
+                            <input asp-for="Price" class="form-control" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Room_tipe" class="form-label">Loại phòng</label>
+                            <input asp-for="Room_tipe" class="form-control" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="ImageUrl" class="form-label">Link Hình Ảnh</label>
+                            <input asp-for="ImageUrl" class="form-control" />
+                        </div>
+                        <button type="submit" class="btn text-white" style="background-color: #c5a059;">Lưu Thay Đổi</button>
+                        <a asp-action="Index" class="btn btn-outline-secondary">Hủy</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

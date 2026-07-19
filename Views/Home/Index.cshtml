@@ -1,0 +1,64 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<!-- Hero Section: Ảnh nền sang trọng, phủ mờ -->
+<div class="position-relative text-center text-white" style="height: 85vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; border-radius: 15px; margin-bottom: 50px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+    <div class="container">
+        <h1 class="display-3 fw-bold text-uppercase" style="color: #fff; text-shadow: 3px 3px 6px rgba(0,0,0,0.4);">KHÁCH SẠN LUMINO</h1>
+        <p class="lead mb-4" style="max-width: 600px; margin: 0 auto;">Tận hưởng kỳ nghỉ trong mơ với không gian sang trọng, tiện nghi đẳng cấp và dịch vụ hoàn hảo.</p>
+        <a asp-controller="Room" asp-action="Index" class="btn btn-lg text-uppercase mt-3" style="background-color: #c5a059; color: white; padding: 15px 40px; border-radius: 5px; font-weight: bold; letter-spacing: 1px;">
+            KHÁM PHÁ PHÒNG NGAY
+        </a>
+    </div>
+</div>
+
+<!-- Phần Dịch vụ: Đã thêm icon An Ninh 24/7 -->
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h2 class="text-uppercase" style="color: #2c2c2c; font-weight: bold;">Dịch Vụ Đẳng Cấp</h2>
+        <div style="width: 80px; height: 3px; background-color: #c5a059; margin: 15px auto;"></div>
+        <p class="text-muted">Chúng tôi cam kết mang đến những trải nghiệm tuyệt vời nhất cho quý khách.</p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Dịch vụ 1: Giữ nguyên -->
+        <div class="col-md-4 d-flex">
+            <div class="p-4 border rounded shadow-sm h-100 w-100 d-flex flex-column align-items-center transition-all hover-shadow">
+                <i class="bi bi-wifi" style="font-size: 3rem; color: #c5a059; margin-bottom: 15px;"></i> <!-- Icon Wi-Fi -->
+                <h4 class="mb-3" style="color: #333;">Wi-Fi Tốc Độ Cao</h4>
+                <p class="text-muted flex-grow-1">Kết nối không giới hạn, phục vụ trọn vẹn nhu cầu làm việc và giải trí của quý khách.</p>
+            </div>
+        </div>
+        <!-- Dịch vụ 2: Giữ nguyên -->
+        <div class="col-md-4 d-flex">
+            <div class="p-4 border rounded shadow-sm h-100 w-100 d-flex flex-column align-items-center transition-all hover-shadow">
+                <i class="bi bi-cup-hot-fill" style="font-size: 3rem; color: #c5a059; margin-bottom: 15px;"></i> <!-- Icon Cà phê -->
+                <h4 class="mb-3" style="color: #333;">Bữa Sáng Miễn Phí</h4>
+                <p class="text-muted flex-grow-1">Thực đơn đa dạng, phong phú được chế biến từ nguyên liệu tươi ngon nhất mỗi ngày.</p>
+            </div>
+        </div>
+        <!-- Dịch vụ 3: ĐÃ THÊM ICON -->
+        <div class="col-md-4 d-flex">
+            <div class="p-4 border rounded shadow-sm h-100 w-100 d-flex flex-column align-items-center transition-all hover-shadow">
+                <!-- Icon Shield (Khiên) tượng trưng cho An Ninh -->
+                <i class="bi bi-shield-check" style="font-size: 3rem; color: #c5a059; margin-bottom: 15px;"></i>
+                <h4 class="mb-3" style="color: #333;">An Ninh 24/7</h4>
+                <p class="text-muted flex-grow-1">Hệ thống an ninh hiện đại, đảm bảo sự an toàn và riêng tư tuyệt đối cho quý khách trong suốt thời gian lưu trú.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Tùy chọn: Thêm một chút CSS cho hiệu ứng hover -->
+<style>
+    .hover-shadow:hover {
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        transform: translateY(-5px);
+        transition: all 0.3s ease;
+    }
+
+    .transition-all {
+        transition: all 0.3s ease;
+    }
+</style>
